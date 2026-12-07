@@ -78,5 +78,3 @@ The repo ships a `render.yaml` blueprint, a `Procfile`, and a `Dockerfile`, so i
 docker build -t clinic-records .
 docker run -p 8000:8000 -e PORT=8000 clinic-records
 ```
-
-Static hosting: https://manzi-ol.github.io/
