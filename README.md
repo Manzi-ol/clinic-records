@@ -67,3 +67,16 @@ Appointments are booked through a custom route that rejects past dates. The pati
 ---
 
 Built by [Manzi](https://github.com/Manzi-ol) - Phase 4: Full Stack & Impact.
+
+## Deploy
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Manzi-ol/clinic-records)
+
+The repo ships a `render.yaml` blueprint, a `Procfile`, and a `Dockerfile`, so it can run on any container host:
+
+```bash
+docker build -t clinic-records .
+docker run -p 8000:8000 -e PORT=8000 clinic-records
+```
+
+Static hosting: https://manzi-ol.github.io/
